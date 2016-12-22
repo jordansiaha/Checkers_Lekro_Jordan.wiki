@@ -17,3 +17,8 @@ TODO:
 * Network connectivity
 * Sound
 * Texture loading, rendering using textures
+
+name ideas:
+- Ciaccona
+- Tabulariyarou
+- ???
